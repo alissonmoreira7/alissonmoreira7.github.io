@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excluir conta · Nexus Finance</title>
+<meta name="description" content="Como excluir sua conta do Nexus Finance e o que acontece com os seus dados.">
+<!-- Pronto para publicar depois de trocar todos os trechos entre colchetes. -->
+<style>
+:root { color-scheme: light dark; --texto: #1d2330; --suave: #5b6475; --fundo: #ffffff; --cartao: #f4f6fa; --destaque: #2f5bea; --borda: #dfe3ec; }
+@media (prefers-color-scheme: dark) { :root { --texto: #e8ebf2; --suave: #a3abbb; --fundo: #10141c; --cartao: #181e29; --destaque: #7d9bff; --borda: #2a3242; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: var(--fundo); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header p { color: var(--suave); margin-top: 0; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 8px; }
+h2 { font-size: 1.25rem; margin-top: 36px; }
+a { color: var(--destaque); }
+.cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borda); }
+th { font-weight: 600; }
+footer { margin-top: 48px; color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Excluir sua conta do Nexus Finance</h1>
+  <p>Aplicativo Nexus Finance, de [NOME DO DESENVOLVEDOR COMO APARECE NA LOJA].</p>
+</header>
+
+<div class="cartao">
+  <h2 style="margin-top:0">Pelo app (na hora)</h2>
+  <ol>
+    <li>Abra o Nexus Finance e entre na sua conta.</li>
+    <li>Toque em <strong>Perfil</strong>.</li>
+    <li>Toque em <strong>Excluir minha conta</strong>.</li>
+    <li>Digite <strong>EXCLUIR</strong> e confirme.</li>
+  </ol>
+  <p>A conta e os dados são apagados imediatamente.</p>
+</div>
+
+<div class="cartao">
+  <h2 style="margin-top:0">Sem o app instalado</h2>
+  <p>Envie um e-mail para <a href="mailto:[E-MAIL DE PRIVACIDADE]?subject=Excluir%20minha%20conta%20do%20Nexus%20Finance">[E-MAIL DE PRIVACIDADE]</a> com o assunto <strong>Excluir minha conta do Nexus Finance</strong>, a partir do mesmo e-mail cadastrado na conta. Se não tiver mais acesso a esse e-mail, explique na mensagem para que possamos confirmar que a conta é sua.</p>
+  <p>Excluímos a conta em até [PRAZO, por exemplo 15] dias e respondemos confirmando.</p>
+</div>
+
+<h2>O que é apagado</h2>
+<ul>
+  <li>Dados de cadastro: nome, e-mail, CPF e senha.</li>
+  <li>Foto de perfil.</li>
+  <li>Todas as contas, saldos e transações, inclusive as importadas de extratos.</li>
+  <li>Categorias, regras de categoria, gastos previstos e projeções.</li>
+  <li>Dados de empresa (PJ), impostos e pró-labore.</li>
+  <li>O registro do plano e do uso dentro do app.</li>
+</ul>
+
+<h2>O que fica guardado e por quanto tempo</h2>
+<p>Ficam apenas os avisos de pagamento enviados pela loja (identificador da conta, tipo do evento, ambiente, resultado e data), sem nenhum dado financeiro seu, por [PRAZO, por exemplo 5 anos], para conferência de cobranças. Cópias de segurança do banco de dados são apagadas automaticamente em até [PRAZO DOS BACKUPS] dias.</p>
+
+<h2>Assinatura do Nexus Pro</h2>
+<p>Excluir a conta não cancela a assinatura. Cancele antes, para não ser cobrado de novo:</p>
+<ul>
+  <li>Android: <a href="https://play.google.com/store/account/subscriptions">Google Play &gt; Pagamentos e assinaturas &gt; Assinaturas</a></li>
+  <li>iPhone: <a href="https://apps.apple.com/account/subscriptions">Ajustes &gt; seu nome &gt; Assinaturas</a></li>
+</ul>
+
+<p>Para saber mais, leia a <a href="[ENDEREÇO DA POLÍTICA DE PRIVACIDADE]">política de privacidade</a>.</p>
+
+<footer>Nexus Finance · [NOME OU RAZÃO SOCIAL] · <a href="mailto:[E-MAIL DE PRIVACIDADE]">[E-MAIL DE PRIVACIDADE]</a></footer>
+</main>
+</body>
+</html>

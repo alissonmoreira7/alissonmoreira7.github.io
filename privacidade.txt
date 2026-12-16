@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · Nexus Finance</title>
+<meta name="description" content="Como o Nexus Finance coleta, usa e protege os seus dados.">
+<!-- Pronto para publicar depois de trocar todos os trechos entre colchetes. -->
+<style>
+:root { color-scheme: light dark; --texto: #1d2330; --suave: #5b6475; --fundo: #ffffff; --cartao: #f4f6fa; --destaque: #2f5bea; --borda: #dfe3ec; }
+@media (prefers-color-scheme: dark) { :root { --texto: #e8ebf2; --suave: #a3abbb; --fundo: #10141c; --cartao: #181e29; --destaque: #7d9bff; --borda: #2a3242; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: var(--fundo); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header p { color: var(--suave); margin-top: 0; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 8px; }
+h2 { font-size: 1.25rem; margin-top: 36px; }
+a { color: var(--destaque); }
+.cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borda); }
+th { font-weight: 600; }
+footer { margin-top: 48px; color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Política de privacidade do Nexus Finance</h1>
+  <p>Vigente desde [DATA DE PUBLICAÇÃO]. Última atualização: [DATA DE PUBLICAÇÃO].</p>
+</header>
+
+<p>Esta política explica quais dados o aplicativo Nexus Finance coleta, para que usa, com quem compartilha, por quanto tempo guarda e como você exerce os seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018, a LGPD).</p>
+
+<h2>1. Quem é o responsável pelos seus dados</h2>
+<p>O controlador dos dados é [NOME OU RAZÃO SOCIAL], [CPF OU CNPJ], com endereço em [ENDEREÇO]. Para qualquer assunto sobre privacidade, fale com [NOME DO ENCARREGADO OU "o canal de privacidade"] pelo e-mail <a href="mailto:[E-MAIL DE PRIVACIDADE]">[E-MAIL DE PRIVACIDADE]</a>.</p>
+
+<h2>2. Quais dados coletamos</h2>
+<table>
+  <tr><th>Dado</th><th>De onde vem</th></tr>
+  <tr><td>Nome, e-mail e CPF</td><td>Você informa no cadastro e pode alterar no Perfil.</td></tr>
+  <tr><td>Senha</td><td>Você cria no cadastro. Guardamos apenas uma versão cifrada (hash); ninguém consegue ler a sua senha.</td></tr>
+  <tr><td>Foto de perfil (opcional)</td><td>Você escolhe na galeria. O app reduz a imagem e remove dados como localização antes de enviar.</td></tr>
+  <tr><td>Dados financeiros</td><td>Contas, saldos, transações, descrições, categorias, regras de categoria, gastos previstos e projeções que você lança à mão ou importa de arquivos de extrato (CSV ou OFX).</td></tr>
+  <tr><td>Dados de empresa (PJ), se você usar</td><td>Regime tributário, percentuais e valores de impostos e pró-labore que você informa.</td></tr>
+  <tr><td>Assinatura do Nexus Pro</td><td>Situação da assinatura, produto, datas e loja, enviados pela loja de aplicativos por meio da RevenueCat.</td></tr>
+  <tr><td>Endereço IP</td><td>Usado só na memória do servidor, por pouco tempo, para limitar tentativas erradas de login. Não fica gravado.</td></tr>
+</table>
+<p><strong>O que não coletamos:</strong> senha ou acesso ao seu banco (a importação é feita por arquivo que você escolhe), número de cartão, localização, contatos, câmera, microfone, nem identificadores de publicidade. O app não exibe anúncios e não usa ferramentas de rastreamento de terceiros.</p>
+
+<h2>3. Para que usamos e com qual base legal</h2>
+<table>
+  <tr><th>Finalidade</th><th>Base legal (LGPD, art. 7º)</th></tr>
+  <tr><td>Criar e manter a sua conta, mostrar e organizar as suas finanças, gerar relatórios e projeções</td><td>Execução de contrato (inciso V)</td></tr>
+  <tr><td>Identificar a sua conta e evitar cadastros duplicados (CPF e e-mail)</td><td>Execução de contrato (inciso V)</td></tr>
+  <tr><td>Liberar e conferir a assinatura do Nexus Pro</td><td>Execução de contrato (inciso V)</td></tr>
+  <tr><td>Guardar registros de pagamento para conferência de cobranças</td><td>Cumprimento de obrigação legal (inciso II) e exercício regular de direitos (inciso VI)</td></tr>
+  <tr><td>Proteger a sua conta contra acessos indevidos</td><td>Legítimo interesse (inciso IX)</td></tr>
+</table>
+<p>Não vendemos os seus dados e não os usamos para publicidade.</p>
+
+<h2>4. Com quem compartilhamos</h2>
+<ul>
+  <li><strong>[PROVEDOR DE HOSPEDAGEM]</strong>, que hospeda o servidor e o banco de dados em [PAÍS OU REGIÃO].</li>
+  <li><strong>RevenueCat</strong> (Estados Unidos), que gerencia as assinaturas. Recebe apenas o identificador da sua conta no Nexus Finance e os dados da compra enviados pela loja.</li>
+  <li><strong>Google Play e App Store</strong>, que processam o pagamento da assinatura. Os dados do seu cartão ficam com a loja; nós não os recebemos.</li>
+  <li><strong>Autoridades</strong>, apenas quando a lei ou uma ordem judicial exigir.</li>
+</ul>
+
+<h2>5. Transferência para outros países</h2>
+<p>Alguns desses serviços ficam fora do Brasil, como a RevenueCat, nos Estados Unidos. Nesses casos a transferência acontece para executar o contrato com você (LGPD, art. 33, inciso IX) e com fornecedores que adotam medidas de segurança compatíveis com a LGPD.</p>
+
+<h2>6. Por quanto tempo guardamos</h2>
+<ul>
+  <li>Enquanto a sua conta existir, guardamos os dados para prestar o serviço.</li>
+  <li>Quando você exclui a conta, apagamos na hora o cadastro, a foto e todos os dados financeiros e de empresa.</li>
+  <li>Ficam guardados apenas os avisos de pagamento enviados pela loja (identificador da conta, tipo do evento, ambiente, resultado e data), sem nenhum dado financeiro seu, por [PRAZO, por exemplo 5 anos], para conferência de cobranças.</li>
+  <li>Cópias de segurança do banco de dados são apagadas automaticamente em até [PRAZO DOS BACKUPS] dias.</li>
+</ul>
+
+<h2>7. Como protegemos os dados</h2>
+<p>Toda comunicação entre o app e o servidor usa HTTPS. A senha é guardada cifrada, a sessão fica no armazenamento seguro do aparelho (Keystore no Android, Keychain no iPhone) e o CPF aparece mascarado no app. O acesso ao servidor é restrito. Se acontecer um incidente de segurança que possa trazer risco ou dano relevante, avisaremos você e a Autoridade Nacional de Proteção de Dados (ANPD), como manda a LGPD.</p>
+
+<h2>8. Seus direitos</h2>
+<p>Pela LGPD (art. 18), você pode pedir a qualquer momento:</p>
+<ul>
+  <li>confirmação de que tratamos os seus dados e acesso a eles;</li>
+  <li>correção de dados incompletos, inexatos ou desatualizados (nome, e-mail e CPF você mesmo altera no Perfil);</li>
+  <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;</li>
+  <li>portabilidade dos dados;</li>
+  <li>eliminação dos dados e informação sobre com quem os compartilhamos;</li>
+  <li>revisão de decisões tomadas só por meios automatizados.</li>
+</ul>
+<p>Para exercer esses direitos, escreva para <a href="mailto:[E-MAIL DE PRIVACIDADE]">[E-MAIL DE PRIVACIDADE]</a> a partir do e-mail cadastrado na conta. Respondemos em até 15 dias. Você também pode reclamar à ANPD.</p>
+
+<h2>9. Como excluir a sua conta</h2>
+<p>No app, abra <strong>Perfil</strong> e toque em <strong>Excluir minha conta</strong>. Se você não tem mais o app instalado, veja <a href="[ENDEREÇO DA PÁGINA DE EXCLUSÃO]">como pedir a exclusão pela web</a>. Excluir a conta não cancela a assinatura na loja: cancele antes no Google Play ou na App Store.</p>
+
+<h2>10. Menores de idade</h2>
+<p>O Nexus Finance é destinado a maiores de 18 anos e não coleta dados de crianças e adolescentes de forma intencional.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão fica nesta página com a data de atualização. Mudanças importantes também são avisadas no app.</p>
+
+<footer>Nexus Finance · [NOME OU RAZÃO SOCIAL] · <a href="mailto:[E-MAIL DE PRIVACIDADE]">[E-MAIL DE PRIVACIDADE]</a></footer>
+</main>
+</body>
+</html>
